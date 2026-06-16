@@ -1,13 +1,116 @@
-<<<<<<< HEAD
-# React + Vite
+# MERN E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack E-Commerce Web Application built using MongoDB, Express.js, React.js, and Node.js. The platform provides a seamless shopping experience for customers and a powerful admin dashboard for managing products and orders.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-=======
-# Eco-Commerce
-A fully functional E-Commerce Web Application built using the MERN stack (MongoDB, Express.js, React.js, Node.js). This project includes both buyer and admin functionalities, allowing users to browse and purchase products while sellers/admins can manage inventory and orders through a secure admin panel.
->>>>>>> 0d34b63df39d01d93aa2b522466331f70da88f00
+### Customer Features
+- User Registration & Login
+- Product Browsing
+- Product Search & Filtering
+- Shopping Cart Management
+- Order Placement
+- Order Tracking
+
+### Admin Features
+- Admin Authentication
+- Add New Products
+- Update/Delete Products
+- Manage Orders
+- Inventory Management
+
+## Tech Stack
+
+### Frontend
+- React.js
+- Vite
+- Tailwind CSS
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+## Project Structure
+
+```
+Eco-Commerce-main
+│
+├── src/                    # Frontend
+├── forever-full-stack
+│   ├── admin/              # Admin Panel
+│   └── backend/            # Backend API
+│
+├── public/
+└── README.md
+```
+
+## Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/sghprince/mern-ecommerce-app.git
+cd mern-ecommerce-app
+```
+
+### Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### Install Admin Dependencies
+
+```bash
+cd forever-full-stack/admin
+npm install
+```
+
+### Install Backend Dependencies
+
+```bash
+cd ../backend
+npm install
+```
+
+## Environment Variables
+
+Create a `.env` file inside the backend folder and add:
+
+```env
+MONGODB_URI=your_mongodb_uri
+JWT_SECRET=your_secret_key
+CLOUDINARY_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_SECRET_KEY=your_secret
+```
+
+## Run Project
+
+### Frontend
+
+```bash
+npm run dev
+```
+
+### Admin Panel
+
+```bash
+cd forever-full-stack/admin
+npm run dev
+```
+
+### Backend
+
+```bash
+cd forever-full-stack/backend
+npm start
+```
+
+
+## Author
+
+Prince Singh
